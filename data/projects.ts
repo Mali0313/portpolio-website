@@ -56,6 +56,20 @@ export const projects: Project[] = [
     href: "/projects",
   },
   {
+    id: "skycast-weather",
+    title: "SkyCast Weather",
+    type: "Cross-platform live weather & rain radar app",
+    category: "Mobile & Web App",
+    tagline: "Live Meteorological Weather & Rain Radar",
+    description:
+      "A feature-rich, cross-platform weather application built with React Native and Expo. Powered by the Open-Meteo API for real-time global satellite data without API keys. Features include live temperature, smart rain arrival predictions ('Baarish Kab Hogi'), hourly precipitation radar, 7-day extended forecasts, GPS auto-location detection, and dynamic weather-based UI gradients.",
+    technologies: ["React Native", "Expo", "Open-Meteo API", "JavaScript", "Vector Icons"],
+    image: "/images/skycast-weather.png",
+    liveUrl: "https://skycast-weather-webapp.vercel.app",
+    githubUrl: "https://github.com/Mali0313/skycast-weather-webapp",
+    href: "/projects",
+  },
+  {
     id: "nexus-ai",
     title: "NexusAI",
     type: "Full-stack AI chatbot platform",
